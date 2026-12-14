@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leah cumple 7 años 🧚🏻‍♀️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Georgia', serif;
+            background:
+                linear-gradient(
+                    rgba(230, 245, 233, 0.35),
+                    rgba(252, 228, 237, 0.35)
+                ),
+                url("tinkerbell.jpg") center / cover fixed;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+        }
+
+        .invitacion {
+            width: 100%;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.91);
+            border: 2px solid #7fe9e9;
+            border-radius: 25px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(45, 100, 84, 0.2);
+        }
+
+        .decoracion {
+            color: #60c3db;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            color: #86a987;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #8fcce9;
+            font-size: 23px;
+            margin: 15px 0;
+        }
+
+        .subtitulo {
+            color: #6becc1;
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .mensaje {
+            color: #678ffc;
+            font-size: 17px;
+            line-height: 1.7;
+            margin: 15px 0;
+        }
+
+        .datos {
+            background: #f5edf9;
+            border-radius: 18px;
+            padding: 20px;
+            margin: 22px 0;
+            color: #6f5b7e;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .datos strong {
+            color: #8e71a7;
+        }
+
+        .confirmacion {
+            margin-top: 25px;
+        }
+
+        .confirmacion h2 {
+            margin-bottom: 10px;
+        }
+
+        .confirmacion p {
+            color: #74667a;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 13px;
+            margin: 8px 0;
+            border: 1px solid #d6c2e5;
+            border-radius: 12px;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            background: #fffaff;
+            color: #65566c;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 12px;
+            border: none;
+            border-radius: 20px;
+            background: #a8c9a8;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #89ae8b;
+            transform: scale(1.02);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        #mensajeRespuesta {
+            margin-top: 15px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .despedida {
+            color: #9878a9;
+            margin-top: 25px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .estrellas {
+            color: #c3a4d9;
+            font-size: 20px;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 480px) {
+            .invitacion {
+                padding: 28px 18px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="invitacion">
+
+        <div class="decoracion">✧ 🧚🏻‍♀️ ✧</div>
+
+        <p class="subtitulo">
+            ¡Una aventura mágica está por comenzar!
+        </p>
+
+        <h1>Leah</h1>
+
+        <h2>¡Cumple 7 años!</h2>
+
+        <p class="mensaje">
+            Estás invitado a celebrar un día lleno de magia,
+            alegría y diversión en el mundo de las hadas.
+            ¡No puedes faltar!
+        </p>
+
+        <div class="datos">
+
+            <p>🌸 <strong>Fecha:</strong></p>
+            <p>Domingo 20 de diciembre de 2026</p>
+
+            <p>🕚 <strong>Hora:</strong></p>
+            <p>11:00 a. m.</p>
+
+            <p>📍 <strong>Lugar:</strong></p>
+            <p>Wenslao Domingues, colonia La Isla #5</p>
+
+        </div>
+
+        <div class="confirmacion">
+
+            <h2>Confirma tu asistencia ✨</h2>
+
+            <p>
+                Nos encantaría contar contigo.
+                Por favor, dinos si podrás acompañarnos.
+            </p>
+
+            <form id="formulario">
+
+                <input
+                    type="text"
+                    name="nombre"
+                    placeholder="Escribe tu nombre"
+                    required
+                >
+
+                <select name="asistencia" required>
+                    <option value="">¿Podrás asistir?</option>
+                    <option value="Sí asistiré">¡Sí, asistiré!</option>
+                    <option value="No podré asistir">No podré asistir</option>
+                </select>
+
+                <button type="submit" id="botonEnviar">
+                    Enviar confirmación 💗
+                </button>
+
+            </form>
+
+            <p id="mensajeRespuesta"></p>
+
+        </div>
+
+        <p class="despedida">
+            ¡Te esperamos para vivir<br>
+            una celebración de cuento de hadas!
+        </p>
+
+        <div class="estrellas">
+            ✨ 🌷 ✨
+        </div>
+
+    </div>
+
+    <script>
+        const formulario = document.getElementById("formulario");
+        const mensajeRespuesta = document.getElementById("mensajeRespuesta");
+        const botonEnviar = document.getElementById("botonEnviar");
+
+        formulario.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            botonEnviar.disabled = true;
+            botonEnviar.textContent = "Enviando...";
+            mensajeRespuesta.textContent = "";
+
+            try {
+
+                const respuesta = await fetch(
+                    "https://formspree.io/f/xnpvdgly",
+                    {
+                        method: "POST",
+                        body: new FormData(formulario),
+                        headers: {
+                            "Accept": "application/json"
+                        }
+                    }
+                );
+
+                if (respuesta.ok) {
+
+                    mensajeRespuesta.textContent =
+                        "¡Gracias por confirmar! 💗";
+
+                    mensajeRespuesta.style.color = "#65976b";
+
+                    formulario.reset();
+
+                } else {
+
+                    throw new Error("No se pudo enviar");
+
+                }
+
+            } catch (error) {
+
+                mensajeRespuesta.textContent =
+                    "Hubo un problema al enviar. Inténtalo nuevamente.";
+
+                mensajeRespuesta.style.color = "#c45b75";
+
+            }
+
+            botonEnviar.disabled = false;
+            botonEnviar.textContent = "Enviar confirmación 💗";
+
+        });
+    </script>
+
+</body>
+</html>
